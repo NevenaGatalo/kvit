@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kvit</string>
+
+    <!-- Common actions -->
+    <string name="action_next">Next</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_back">Back</string>
+    <string name="action_save">Save</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+    <string name="action_later">Maybe later</string>
+
+    <!-- Onboarding -->
+    <string name="onb_welcome_title">Welcome to Kvit</string>
+    <string name="onb_welcome_body">All your subscriptions, one clear overview. Pick a language to get going.</string>
+    <string name="lang_sr">Srpski</string>
+    <string name="lang_en">English</string>
+    <string name="lang_fr">Français</string>
+    <string name="onb_track_title">Every subscription in one place</string>
+    <string name="onb_track_body">Netflix, Spotify, a domain or the gym — Kvit shows you when the next charge lands and how much you spend monthly.</string>
+    <string name="onb_private_title">Stays on your phone</string>
+    <string name="onb_private_body">No account, no bank linking, no cloud. All data lives locally on your device — you decide.</string>
+    <string name="onb_remind_title">Reminded before you pay</string>
+    <string name="onb_remind_body">Kvit pings you a few days ahead, so you can cancel what you no longer need.</string>
+    <string name="onb_enable_notifications">Turn on reminders</string>
+
+    <!-- Dashboard -->
+    <string name="dash_overview">Overview</string>
+    <string name="dash_title">Your subscriptions</string>
+    <string name="dash_this_month">This month</string>
+    <string name="dash_yearly_fmt">%1$s / year</string>
+    <string name="dash_until_charge">until charge</string>
+    <string name="dash_other_currencies">+%1$d more currencies</string>
+    <string name="dash_convert_to">Convert all to %1$s</string>
+    <string name="dash_showing_converted">Converted to %1$s</string>
+    <string name="dash_converted_missing">Converted to %1$s · %2$d missing rate</string>
+    <string name="dash_subscriptions">Subscriptions</string>
+    <string name="dash_empty_title">No subscriptions yet</string>
+    <string name="dash_empty_body">Add your first one with the + button below</string>
+    <string name="filter_all">All</string>
+    <string name="filter_due_soon">Due soon</string>
+    <string name="filter_active">Active</string>
+    <string name="filter_paused">Paused</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_canceled">Canceled</string>
+    <string name="status_today">Today</string>
+    <string name="status_in_days">in %1$dd</string>
+    <string name="pill_due_soon">Soon</string>
+    <string name="bell_upcoming_title">Upcoming charges</string>
+    <string name="bell_upcoming_empty_title">All clear</string>
+    <string name="bell_upcoming_empty">No charges in the next 30 days. We\'ll remind you before the next one.</string>
+    <string name="bell_desc">Notifications</string>
+
+    <!-- Tabs -->
+    <string name="tab_home">Overview</string>
+    <string name="tab_stats">Statistics</string>
+    <string name="tab_settings">Settings</string>
+    <string name="fab_add">Add subscription</string>
+
+    <!-- Billing cycles -->
+    <string name="cycle_weekly">Weekly</string>
+    <string name="cycle_monthly">Monthly</string>
+    <string name="cycle_quarterly">Quarterly</string>
+    <string name="cycle_yearly">Yearly</string>
+
+    <!-- Categories -->
+    <string name="cat_entertainment">Entertainment</string>
+    <string name="cat_music">Music</string>
+    <string name="cat_work">Work</string>
+    <string name="cat_health">Health</string>
+    <string name="cat_software">Software</string>
+    <string name="cat_other">Other</string>
+
+    <!-- Editor -->
+    <string name="editor_new">New subscription</string>
+    <string name="editor_edit">Edit subscription</string>
+    <string name="editor_subtitle">Fill in the details</string>
+    <string name="editor_name">Name</string>
+    <string name="editor_name_hint">e.g. Netflix</string>
+    <string name="editor_amount">Amount</string>
+    <string name="editor_currency">Currency</string>
+    <string name="editor_cycle">Cycle</string>
+    <string name="editor_cycle_title">Billing cycle</string>
+    <string name="editor_category">Category</string>
+    <string name="editor_date">Charge date</string>
+    <string name="editor_reminder">Reminder</string>
+    <string name="editor_reminder_sub">%1$d days before the charge</string>
+    <string name="editor_note">Note</string>
+    <string name="editor_note_hint">Optional</string>
+    <string name="editor_paused">Paused</string>
+    <string name="editor_paused_sub">Hidden from totals until you resume it</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="editor_delete">Delete subscription</string>
+    <string name="editor_delete_confirm_title">Delete this subscription?</string>
+    <string name="editor_delete_confirm_body">“%1$s” will be permanently removed.</string>
+    <string name="date_minus_day">−1 day</string>
+    <string name="date_plus_day">+1 day</string>
+    <string name="date_minus_month">−1 month</string>
+    <string name="date_plus_month">+1 month</string>
+
+    <!-- Stats -->
+    <string name="stats_title">Statistics</string>
+    <string name="stats_subtitle">Where your money goes</string>
+    <string name="stats_monthly">Monthly</string>
+    <string name="stats_yearly">Yearly</string>
+    <string name="stats_active_fmt">%1$d active</string>
+    <string name="stats_monthly_fmt">%1$s / mo</string>
+    <string name="stats_avg">Average per subscription</string>
+    <string name="stats_by_category">By category</string>
+    <string name="stats_top">Most expensive</string>
+    <string name="stats_by_cycle">By cycle</string>
+    <string name="stats_next30">Next 30 days</string>
+    <string name="stats_next30_fmt">%1$d charges</string>
+    <string name="stats_empty">Add a subscription to see analytics</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_subtitle">App &amp; data</string>
+    <string name="settings_language">App language</string>
+    <string name="settings_preferences">Preferences</string>
+    <string name="settings_currency">Default currency</string>
+    <string name="settings_notifications">Notifications</string>
+    <string name="settings_notifications_sub">Reminders before each charge</string>
+    <string name="settings_battery">Reminders not arriving?</string>
+    <string name="settings_battery_sub">Allow Kvit to run in the background</string>
+    <string name="settings_data">Your data</string>
+    <string name="settings_backup">Back up &amp; restore</string>
+    <string name="settings_backup_sub">Save a file to Google Drive or your phone</string>
+    <string name="settings_backup_export">Export backup</string>
+    <string name="settings_backup_export_sub">Save all subscriptions to a .kvit file</string>
+    <string name="settings_backup_import">Restore backup</string>
+    <string name="settings_backup_import_sub">Replace your data from a .kvit file</string>
+    <string name="settings_backup_note">Pick a Google Drive folder in the next screen to keep your backup in the cloud. Restoring replaces everything currently on this device.</string>
+    <string name="settings_backup_restore_confirm_title">Restore from backup?</string>
+    <string name="settings_backup_restore_confirm_body">This replaces every subscription currently on this device with the ones from the file. There is no undo.</string>
+    <string name="backup_exported">Backup saved · %1$d subscriptions</string>
+    <string name="backup_imported">Restored %1$d subscriptions</string>
+    <string name="backup_invalid">That file isn\'t a Kvit backup</string>
+    <string name="backup_error">Backup failed. Please try again.</string>
+    <string name="settings_delete_all">Delete all data</string>
+    <string name="settings_delete_all_sub">Removes every subscription</string>
+    <string name="settings_delete_confirm_title">Delete everything?</string>
+    <string name="settings_delete_confirm_body">This permanently deletes all subscriptions. There is no undo.</string>
+    <string name="settings_about">About Kvit</string>
+    <string name="settings_about_app">About the app</string>
+    <string name="settings_version">Version</string>
+    <string name="settings_privacy_note">All data stays on this device</string>
+    <string name="about_body">Kvit keeps all your subscriptions in one place and reminds you before each renewal — fully offline, no account required.</string>
+    <string name="settings_rates_on">On</string>
+    <string name="settings_rates_off">Off</string>
+    <string name="settings_rates_desc">Convert every subscription into your main currency using daily rates.</string>
+    <string name="settings_rates_per_currency">Rate per currency</string>
+
+    <!-- Settings · exchange rates -->
+    <string name="settings_rates">Exchange rates</string>
+    <string name="settings_convert_totals">Convert totals</string>
+    <string name="settings_convert_totals_sub">Sum everything in %1$s</string>
+    <string name="settings_refresh_rates">Refresh rates</string>
+    <string name="settings_rates_updated">Updated %1$s</string>
+    <string name="settings_rates_never">Not fetched yet — tap to update</string>
+    <string name="settings_rate_missing">no rate</string>
+    <string name="settings_rate_manual">manual</string>
+    <string name="settings_rate_edit_title">Rate for %1$s</string>
+    <string name="settings_rate_edit_body">Set how much 1 %1$s is worth in %2$s. Leave to override the fetched rate.</string>
+    <string name="settings_rate_reset">Use automatic rate</string>
+
+    <!-- Terms / external services -->
+    <string name="terms_title">Terms &amp; privacy</string>
+    <string name="terms_body">Kvit stores all your data locally on this device — no account, no cloud. The only optional network use is fetching daily exchange rates from frankfurter.dev (European Central Bank data). No personal or financial data ever leaves your device. By continuing you agree to this.</string>
+    <string name="terms_agree">I agree &amp; continue</string>
+    <string name="terms_link">Terms &amp; privacy</string>
+    <string name="terms_checkbox">I have read and accept the terms</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Charge reminders</string>
+    <string name="notif_channel_desc">Alerts before a subscription is charged</string>
+    <string name="notif_title">%1$s renews soon</string>
+    <string name="notif_body">%1$s in %2$d days. Cancel in time if you no longer need it.</string>
+</resources>

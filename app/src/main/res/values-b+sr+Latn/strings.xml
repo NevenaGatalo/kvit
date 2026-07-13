@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kvit</string>
+
+    <!-- Common actions -->
+    <string name="action_next">Dalje</string>
+    <string name="action_skip">Preskoči</string>
+    <string name="action_back">Nazad</string>
+    <string name="action_save">Sačuvaj</string>
+    <string name="action_confirm">Potvrdi</string>
+    <string name="action_cancel">Otkaži</string>
+    <string name="action_close">Zatvori</string>
+    <string name="action_later">Kasnije</string>
+
+    <!-- Onboarding -->
+    <string name="onb_welcome_title">Dobrodošao u Kvit</string>
+    <string name="onb_welcome_body">Sve tvoje pretplate, jedan pregledan ekran. Izaberi jezik da krenemo.</string>
+    <string name="lang_sr">Srpski</string>
+    <string name="lang_en">English</string>
+    <string name="lang_fr">Français</string>
+    <string name="onb_track_title">Sve pretplate na jednom mestu</string>
+    <string name="onb_track_body">Netflix, Spotify, domen ili teretana — Kvit ti pokazuje kada sledeća naplata pada i koliko trošiš mesečno.</string>
+    <string name="onb_private_title">Ostaje na tvom telefonu</string>
+    <string name="onb_private_body">Bez naloga, bez povezivanja banke, bez cloud-a. Svi podaci su lokalno na uređaju — ti odlučuješ.</string>
+    <string name="onb_remind_title">Podseti me pre naplate</string>
+    <string name="onb_remind_body">Kvit te obavesti par dana ranije, da stigneš da otkažeš ono što ti više ne treba.</string>
+    <string name="onb_enable_notifications">Uključi podsetnike</string>
+
+    <!-- Dashboard -->
+    <string name="dash_overview">Pregled</string>
+    <string name="dash_title">Tvoje pretplate</string>
+    <string name="dash_this_month">Ovaj mesec</string>
+    <string name="dash_yearly_fmt">%1$s / godišnje</string>
+    <string name="dash_until_charge">do naplate</string>
+    <string name="dash_other_currencies">+%1$d druge valute</string>
+    <string name="dash_convert_to">Preračunaj sve u %1$s</string>
+    <string name="dash_showing_converted">Preračunato u %1$s</string>
+    <string name="dash_converted_missing">Preračunato u %1$s · %2$d bez kursa</string>
+    <string name="dash_subscriptions">Pretplate</string>
+    <string name="dash_empty_title">Još nema pretplata</string>
+    <string name="dash_empty_body">Dodaj prvu preko + dugmeta u dnu</string>
+    <string name="filter_all">Sve</string>
+    <string name="filter_due_soon">Uskoro</string>
+    <string name="filter_active">Aktivne</string>
+    <string name="filter_paused">Pauzirane</string>
+    <string name="status_paused">Pauzirano</string>
+    <string name="status_canceled">Otkazano</string>
+    <string name="status_today">Danas</string>
+    <string name="status_in_days">za %1$dd</string>
+    <string name="pill_due_soon">Uskoro</string>
+    <string name="bell_upcoming_title">Predstojeće naplate</string>
+    <string name="bell_upcoming_empty_title">Sve čisto</string>
+    <string name="bell_upcoming_empty">Nema naplata u narednih 30 dana. Podsetićemo te pre sledeće.</string>
+    <string name="bell_desc">Obaveštenja</string>
+
+    <!-- Tabs -->
+    <string name="tab_home">Pregled</string>
+    <string name="tab_stats">Statistika</string>
+    <string name="tab_settings">Podešavanja</string>
+    <string name="fab_add">Dodaj pretplatu</string>
+
+    <!-- Billing cycles -->
+    <string name="cycle_weekly">Nedeljno</string>
+    <string name="cycle_monthly">Mesečno</string>
+    <string name="cycle_quarterly">Kvartalno</string>
+    <string name="cycle_yearly">Godišnje</string>
+
+    <!-- Categories -->
+    <string name="cat_entertainment">Zabava</string>
+    <string name="cat_music">Muzika</string>
+    <string name="cat_work">Posao</string>
+    <string name="cat_health">Zdravlje</string>
+    <string name="cat_software">Softver</string>
+    <string name="cat_other">Ostalo</string>
+
+    <!-- Editor -->
+    <string name="editor_new">Nova pretplata</string>
+    <string name="editor_edit">Izmeni pretplatu</string>
+    <string name="editor_subtitle">Popuni detalje</string>
+    <string name="editor_name">Naziv</string>
+    <string name="editor_name_hint">npr. Netflix</string>
+    <string name="editor_amount">Iznos</string>
+    <string name="editor_currency">Valuta</string>
+    <string name="editor_cycle">Ciklus</string>
+    <string name="editor_cycle_title">Ciklus naplate</string>
+    <string name="editor_category">Kategorija</string>
+    <string name="editor_date">Datum naplate</string>
+    <string name="editor_reminder">Podsetnik</string>
+    <string name="editor_reminder_sub">%1$d dana pre naplate</string>
+    <string name="editor_note">Beleška</string>
+    <string name="editor_note_hint">Opciono</string>
+    <string name="editor_paused">Pauzirano</string>
+    <string name="editor_paused_sub">Sakriveno iz zbirova dok ne nastaviš</string>
+    <string name="action_pause">Pauziraj</string>
+    <string name="action_resume">Nastavi</string>
+    <string name="editor_delete">Obriši pretplatu</string>
+    <string name="editor_delete_confirm_title">Obrisati pretplatu?</string>
+    <string name="editor_delete_confirm_body">„%1$s“ će biti trajno uklonjena.</string>
+    <string name="date_minus_day">−1 dan</string>
+    <string name="date_plus_day">+1 dan</string>
+    <string name="date_minus_month">−1 mesec</string>
+    <string name="date_plus_month">+1 mesec</string>
+
+    <!-- Stats -->
+    <string name="stats_title">Statistika</string>
+    <string name="stats_subtitle">Gde ti odlazi novac</string>
+    <string name="stats_monthly">Mesečno</string>
+    <string name="stats_yearly">Godišnje</string>
+    <string name="stats_active_fmt">%1$d aktivnih</string>
+    <string name="stats_monthly_fmt">%1$s / mesečno</string>
+    <string name="stats_avg">Prosek po pretplati</string>
+    <string name="stats_by_category">Po kategorijama</string>
+    <string name="stats_top">Najskuplje</string>
+    <string name="stats_by_cycle">Po ciklusu</string>
+    <string name="stats_next30">Narednih 30 dana</string>
+    <string name="stats_next30_fmt">%1$d naplata</string>
+    <string name="stats_empty">Dodaj pretplatu da vidiš analitiku</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Podešavanja</string>
+    <string name="settings_subtitle">Aplikacija i podaci</string>
+    <string name="settings_language">Jezik aplikacije</string>
+    <string name="settings_preferences">Podešavanja prikaza</string>
+    <string name="settings_currency">Podrazumevana valuta</string>
+    <string name="settings_notifications">Obaveštenja</string>
+    <string name="settings_notifications_sub">Podsetnici pre svake naplate</string>
+    <string name="settings_battery">Podsetnici ne stižu?</string>
+    <string name="settings_battery_sub">Dozvoli Kvitu rad u pozadini</string>
+    <string name="settings_data">Tvoji podaci</string>
+    <string name="settings_backup">Rezervna kopija</string>
+    <string name="settings_backup_sub">Sačuvaj fajl na Google Drive ili telefon</string>
+    <string name="settings_backup_export">Napravi kopiju</string>
+    <string name="settings_backup_export_sub">Sačuvaj sve pretplate u .kvit fajl</string>
+    <string name="settings_backup_import">Vrati iz kopije</string>
+    <string name="settings_backup_import_sub">Zameni podatke iz .kvit fajla</string>
+    <string name="settings_backup_note">Na sledećem ekranu izaberi Google Drive folder da čuvaš kopiju u cloud-u. Vraćanje zamenjuje sve što je trenutno na uređaju.</string>
+    <string name="settings_backup_restore_confirm_title">Vratiti iz kopije?</string>
+    <string name="settings_backup_restore_confirm_body">Ovim zamenjuješ sve pretplate na uređaju onima iz fajla. Nema poništavanja.</string>
+    <string name="backup_exported">Kopija sačuvana · %1$d pretplata</string>
+    <string name="backup_imported">Vraćeno %1$d pretplata</string>
+    <string name="backup_invalid">Taj fajl nije Kvit kopija</string>
+    <string name="backup_error">Kopija nije uspela. Pokušaj ponovo.</string>
+    <string name="settings_delete_all">Obriši sve podatke</string>
+    <string name="settings_delete_all_sub">Uklanja sve pretplate</string>
+    <string name="settings_delete_confirm_title">Obrisati sve?</string>
+    <string name="settings_delete_confirm_body">Ovim trajno brišeš sve pretplate. Nema poništavanja.</string>
+    <string name="settings_about">O Kvitu</string>
+    <string name="settings_about_app">O aplikaciji</string>
+    <string name="settings_version">Verzija</string>
+    <string name="settings_privacy_note">Svi podaci ostaju na ovom uređaju</string>
+    <string name="about_body">Kvit drži sve tvoje pretplate na jednom mestu i podseti te pre svake obnove — potpuno offline, bez naloga.</string>
+    <string name="settings_rates_on">Uključeno</string>
+    <string name="settings_rates_off">Isključeno</string>
+    <string name="settings_rates_desc">Preračunaj svaku pretplatu u glavnu valutu pomoću dnevnih kurseva.</string>
+    <string name="settings_rates_per_currency">Kurs po valuti</string>
+
+    <!-- Settings · kursevi -->
+    <string name="settings_rates">Kursevi valuta</string>
+    <string name="settings_convert_totals">Preračunaj zbir</string>
+    <string name="settings_convert_totals_sub">Sve sabrano u %1$s</string>
+    <string name="settings_refresh_rates">Osveži kurseve</string>
+    <string name="settings_rates_updated">Ažurirano %1$s</string>
+    <string name="settings_rates_never">Još nije preuzeto — dodirni za ažuriranje</string>
+    <string name="settings_rate_missing">nema kursa</string>
+    <string name="settings_rate_manual">ručno</string>
+    <string name="settings_rate_edit_title">Kurs za %1$s</string>
+    <string name="settings_rate_edit_body">Unesi koliko vredi 1 %1$s u %2$s. Ovim pregaziš automatski kurs.</string>
+    <string name="settings_rate_reset">Koristi automatski kurs</string>
+
+    <!-- Uslovi / eksterni servisi -->
+    <string name="terms_title">Uslovi i privatnost</string>
+    <string name="terms_body">Kvit čuva sve podatke lokalno na ovom uređaju — bez naloga, bez cloud-a. Jedina opciona upotreba mreže je preuzimanje dnevnih kurseva sa frankfurter.dev (podaci Evropske centralne banke). Nijedan lični ni finansijski podatak ne napušta tvoj uređaj. Nastavkom prihvataš ovo.</string>
+    <string name="terms_agree">Prihvatam i nastavljam</string>
+    <string name="terms_link">Uslovi i privatnost</string>
+    <string name="terms_checkbox">Pročitao/la sam i prihvatam uslove</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Podsetnici na naplatu</string>
+    <string name="notif_channel_desc">Obaveštenja pre nego što pretplata bude naplaćena</string>
+    <string name="notif_title">%1$s se uskoro naplaćuje</string>
+    <string name="notif_body">%1$s za %2$d dana. Otkaži na vreme ako ti više ne treba.</string>
+</resources>
