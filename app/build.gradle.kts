@@ -17,11 +17,11 @@ val keystoreProperties = Properties().apply {
 }
 
 android {
-    namespace = "rs.tapizlabs.kvit"
+    namespace = "com.owlcoder.kvit"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "rs.tapizlabs.kvit"
+        applicationId = "com.owlcoder.kvit"
         minSdk = 26
         targetSdk = 35
         versionCode = 3
