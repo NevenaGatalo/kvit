@@ -65,6 +65,10 @@ android {
     packaging {
         resources { excludes += "/META-INF/{AL2.0,LGPL2.1}" }
     }
+    testOptions {
+        // Plain JVM tests must not crash when code touches stubbed android.* classes.
+        unitTests.isReturnDefaultValues = true
+    }
 }
 
 dependencies {
@@ -92,4 +96,7 @@ dependencies {
     implementation(libs.androidx.work.runtime.ktx)
     implementation(libs.kotlinx.coroutines.android)
     implementation(libs.haze)
+
+    testImplementation(libs.junit)
+    testImplementation(libs.kotlinx.coroutines.test)
 }
