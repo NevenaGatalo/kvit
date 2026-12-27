@@ -17,7 +17,7 @@ import com.owlcoder.kvit.reminder.Notifications
 /** Poor-man's DI container — one place that owns the app singletons. */
 class KvitApp : Application() {
     val prefs by lazy { AppPrefs(this) }
-    val repository by lazy { SubscriptionRepository(KvitDatabase.get(this).subscriptionDao()) }
+    val repository by lazy { SubscriptionRepository(KvitDatabase.get(this)) }
     val ratesRepository by lazy { RatesRepository(prefs) }
     val backupManager by lazy { BackupManager(repository, prefs) }
     private val appScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
