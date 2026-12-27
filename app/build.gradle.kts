@@ -71,6 +71,12 @@ android {
     }
 }
 
+ksp {
+    // Room writes one JSON file per database version here; they are committed
+    // so every schema change is reviewable and migrations can be tested.
+    arg("room.schemaLocation", "$projectDir/schemas")
+}
+
 dependencies {
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.lifecycle.runtime.ktx)

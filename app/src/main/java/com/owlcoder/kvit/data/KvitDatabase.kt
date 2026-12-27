@@ -6,7 +6,11 @@ import androidx.room.Room
 import androidx.room.RoomDatabase
 import androidx.room.TypeConverters
 
-@Database(entities = [Subscription::class], version = 1, exportSchema = false)
+/**
+ * Schema JSON for every version is exported to `app/schemas/` (see `ksp` in
+ * app/build.gradle.kts) and committed, so migrations can be tested against it.
+ */
+@Database(entities = [Subscription::class], version = 1, exportSchema = true)
 @TypeConverters(Converters::class)
 abstract class KvitDatabase : RoomDatabase() {
     abstract fun subscriptionDao(): SubscriptionDao
